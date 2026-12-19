@@ -1,0 +1,1 @@
+{"description":"Midnight Coffee Flowers: a beginner inspired-by kitchen perfumery recipe with grams, steps, maceration and patch-test safety.","engines":{"node":">=22"},"license":"MIT","name":"black-opium-kitchen-perfumery","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
